@@ -1,0 +1,2 @@
+panel,E_id,joint_id,E_bytes,joint_bytes,E_BA,joint_BA,delta_BA,groups_better,groups_tied,groups_worse,leave_one_group_out_min_delta_BA,leave_one_group_out_max_delta_BA
+mlp_sz3,MITBIH_sz3_L16_E_73411254c86f,MITBIH_sz3_L16_ER_94f9aa031fb3,46236,32882,0.6964203712602669,0.6154066903008525,-0.08101368095941436,1,1,9,-0.08930023424054097,-0.05369838238868911

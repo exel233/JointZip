@@ -458,5 +458,177 @@
     "source_bytes": 2152,
     "source_sha256": "7927f794b1037ab46a915288721366d3873a100404868901cd38c74f21c593e2",
     "transformation": "Only evidence_path_base replaces a private absolute project path with a project-relative description. All other fields and numeric results are unchanged."
+  },
+  {
+    "file": "results/selectable_constraints/published/mlp_scores.csv",
+    "source": "published_consumers_20261125/mlp_scores.csv",
+    "bytes": 451417,
+    "sha256": "2d193183020d130dc8cbb7820340f3ef59f6dd29ba23b82ab1a069b78c610441"
+  },
+  {
+    "file": "results/selectable_constraints/published/shape_scores.csv",
+    "source": "published_consumers_20261125/shape_scores.csv",
+    "bytes": 366333,
+    "sha256": "a243e617d6508ddb51c67e2b7214d8f1c997be8b88cc7cf9d207cb99861edd1b"
+  },
+  {
+    "file": "results/selectable_constraints/published/rate_scores.csv",
+    "source": "published_consumers_20261125/rate_scores.csv",
+    "bytes": 199257,
+    "sha256": "694216987ba30f9b53e609492d3a098b78c68f30ce69c16da0620f2f5193724d"
+  },
+  {
+    "file": "results/selectable_constraints/published/retrieval_scores.csv",
+    "source": "published_consumers_20261125/retrieval_scores.csv",
+    "bytes": 134736,
+    "sha256": "f56ada3bc815d3b84a04b8206557db4c2eddc651629d0adcb29e1f2d77ba5b9a"
+  },
+  {
+    "file": "results/selectable_constraints/published/ts2vec_scores.csv",
+    "source": "published_consumers_20261125/ts2vec_scores.csv",
+    "bytes": 184560,
+    "sha256": "365166359210ecf9c27611905b39aa3ab20ff04fc7a3cafe2d6c767f90b939aa"
+  },
+  {
+    "file": "results/selectable_constraints/published/same_cr_all.csv",
+    "source": "published_consumers_20261125/same_cr_all.csv",
+    "bytes": 54911,
+    "sha256": "c5ff27147d1942e435f7900ea2297ac046f011d8033c63c1f70994cef7fa9073"
+  },
+  {
+    "file": "results/selectable_constraints/published/same_quality_all.csv",
+    "source": "published_consumers_20261125/same_quality_all.csv",
+    "bytes": 40405,
+    "sha256": "0117d5ff29ab608fe3806c9667c43c1a0bec9d24b1a42fa6c47f23732d6809c1"
+  },
+  {
+    "file": "results/selectable_constraints/published/mlp_locked_test_mlp_sz3_comparison.csv",
+    "source": "published_consumers_20261125/mlp_locked_test_mlp_sz3_comparison.csv",
+    "bytes": 358,
+    "sha256": "44261ae4ba3408c71c817dda83820a4fa0fae8ca0a6756d40a6e4b38593fbe99"
+  },
+  {
+    "file": "results/selectable_constraints/published/mlp_locked_test_minirocket_sz3_comparison.csv",
+    "source": "published_consumers_20261125/mlp_locked_test_minirocket_sz3_comparison.csv",
+    "bytes": 368,
+    "sha256": "70bf663c813473959dae8e170db8be6d2a7ea4c7a250d96ac21fb828c8b5fbd3"
+  },
+  {
+    "file": "results/selectable_constraints/published/mlp_locked_test_minirocket_zfp_comparison.csv",
+    "source": "published_consumers_20261125/mlp_locked_test_minirocket_zfp_comparison.csv",
+    "bytes": 367,
+    "sha256": "618ce52f81fa5be0b22ca3bbd8436a9d52cec34c64358b5e3e5aec7483e763f9"
+  },
+  {
+    "file": "results/selectable_constraints/published/retrieval_locked_test_scores.csv",
+    "source": "published_consumers_20261125/retrieval_locked_test_scores.csv",
+    "bytes": 994,
+    "sha256": "1f395dc102677c17fb5e922a6715ea0209358e2c19e961d533e1d9ccf176c848"
+  },
+  {
+    "file": "results/selectable_constraints/published/mlp_raw_reference.csv",
+    "source": "published_consumers_20261125/mlp_raw_reference.csv",
+    "bytes": 1738,
+    "sha256": "8d0d42fd77dd49a7ea6602d2625647228e56368cf803656a5d9f28914a75b005"
+  },
+  {
+    "file": "results/selectable_constraints/published/shape_raw_reference.csv",
+    "source": "published_consumers_20261125/shape_raw_reference.csv",
+    "bytes": 1730,
+    "sha256": "20262f21461b04430e55039202e81f7496c6c42173d86de70682b8bba4ee6935"
+  },
+  {
+    "file": "results/selectable_constraints/no_e_pilot/encodings.csv",
+    "source": "structured_consumers_20261124/no_e_pilot/encodings.csv",
+    "bytes": 12076,
+    "sha256": "5a0b4bb68aa165adf4fc7683c79940cfe8811517aa0a87f6f68a5d00b216f480"
+  },
+  {
+    "file": "results/selectable_constraints/no_e_pilot/pilot_scores.csv",
+    "source": "structured_consumers_20261124/no_e_pilot/pilot_scores.csv",
+    "bytes": 15011,
+    "sha256": "5e99e3b89a90d099b1c780c545a6b20ed1623b83c1f414c92aa038e946a4b254",
+    "original_sha256": "8d63e5df3e4b40c062cedf3990cae4aaea9954044df944f6a756417c6691bd6f",
+    "transformation": "Per-window predictions omitted. Per-file metrics retained."
+  },
+  {
+    "file": "results/selectable_constraints/no_e_temporal/encodings.csv",
+    "source": "structured_consumers_20261124/no_e_temporal/encodings.csv",
+    "bytes": 13062,
+    "sha256": "95e28981b201943e8666c62b0e8514075be8cd3774a95d1c174b6d539dc374ab"
+  },
+  {
+    "file": "results/selectable_constraints/no_e_temporal/no_e_temporal_scores.csv",
+    "source": "structured_consumers_20261124/no_e_temporal/no_e_temporal_scores.csv",
+    "bytes": 16489,
+    "sha256": "a083bbf4b5456f04eb5eafc7f768ae6eba86bf1a1b89add2d983a263aff929d2"
+  },
+  {
+    "file": "results/selectable_constraints/ra_pilot/scores.csv",
+    "source": "structured_consumers_20261124/ra_pilot/scores.csv",
+    "bytes": 1506,
+    "sha256": "41027a3b684fc881fd259a0983b5581ebf0b17237a4b2ee3a4d27bc1867687ef"
+  },
+  {
+    "file": "results/selectable_constraints/no_e_against_frontier.csv",
+    "source": "structured_consumers_20261124/no_e_against_frontier.csv",
+    "bytes": 13768,
+    "sha256": "d50fe11f4018d576ca55b409e39fd88ae19cd1958154cf1c07346a2a8f4a4f2a"
+  },
+  {
+    "file": "code/docs/vldb/era_same_file_reanalysis_20261119_v2_artifacts/main_existing_files_candidates_5828.csv",
+    "source": "docs/vldb/era_same_file_reanalysis_20261119_v2_artifacts/main_existing_files_candidates_5828.csv",
+    "bytes": 4171459,
+    "sha256": "1d88764dc200cecc895c837f5051a3c46acf48b07e4971192dc3037d8ba46733",
+    "original_sha256": "9239b6542cc48a12d8457825b7103f8be5e37a9b8f560f9e0bb3e83849c54d95",
+    "transformation": "Portable locations for result files and source CSV names."
+  },
+  {
+    "file": "results/selectable_constraints/weakshape_streams/WeakShape_sz3_L16_EA_d68b4246cd2d.jzf",
+    "source": "Synthetic WeakShape complete-file measurement: WeakShape_sz3_L16_EA_d68b4246cd2d",
+    "bytes": 4470,
+    "sha256": "c9c2fc166a97102518bed18ad574b816d8de2efd5a98c6f29044e1a4388b0cc5"
+  },
+  {
+    "file": "results/selectable_constraints/weakshape_streams/WeakShape_sz3_L16_ER_229957cc0ed7.jzf",
+    "source": "Synthetic WeakShape complete-file measurement: WeakShape_sz3_L16_ER_229957cc0ed7",
+    "bytes": 10922,
+    "sha256": "ffa1f8673fb9f2b4ff8ce3c53de276bc8c68a9d7995b90aea31bad524442bc2e"
+  },
+  {
+    "file": "results/selectable_constraints/weakshape_streams/WeakShape_sz3_L16_E_53c202c29d12.jzf",
+    "source": "Synthetic WeakShape complete-file measurement: WeakShape_sz3_L16_E_53c202c29d12",
+    "bytes": 4463,
+    "sha256": "e7ef8fa30354a384783686e784ded99887605fe548401e6d47b3abe302a98789"
+  },
+  {
+    "file": "results/selectable_constraints/weakshape_streams/WeakShape_sz3_L16_E_5d3826c291d9.jzf",
+    "source": "Synthetic WeakShape complete-file measurement: WeakShape_sz3_L16_E_5d3826c291d9",
+    "bytes": 10928,
+    "sha256": "a0cae7a84767815234dae352e1acb3c01b86663a9d046a4983153e549a7237ac"
+  },
+  {
+    "file": "results/selectable_constraints/weakshape_streams/WeakShape_sz3_L16_E_83d9cda4a078.jzf",
+    "source": "Synthetic WeakShape complete-file measurement: WeakShape_sz3_L16_E_83d9cda4a078",
+    "bytes": 15313,
+    "sha256": "ef0d6e3d696b0359411d38a3b0f02aee36594433cca69ba1ae44a5808d0cebec"
+  },
+  {
+    "file": "results/selectable_constraints/weakshape_streams/WeakShape_sz3_L16_E_a66bc5fb2f9b.jzf",
+    "source": "Synthetic WeakShape complete-file measurement: WeakShape_sz3_L16_E_a66bc5fb2f9b",
+    "bytes": 16148,
+    "sha256": "d9fee92d37957d1fe6b7baa5abc8e4697253dec85ccbb7640693e1e35bdc00e9"
+  },
+  {
+    "file": "results/selectable_constraints/weakshape_streams/WeakShape_zfp_L16_ER_909df9ef2364.jzf",
+    "source": "Synthetic WeakShape complete-file measurement: WeakShape_zfp_L16_ER_909df9ef2364",
+    "bytes": 9012,
+    "sha256": "cc1c7e10683284204262d1d43f219e2be087a168093b34fa71641eb3cbe1f429"
+  },
+  {
+    "file": "results/selectable_constraints/weakshape_streams/WeakShape_zfp_L16_E_f417918d6951.jzf",
+    "source": "Synthetic WeakShape complete-file measurement: WeakShape_zfp_L16_E_f417918d6951",
+    "bytes": 12931,
+    "sha256": "4ee902b05456dacabf66d77725cdcdd5000dc75414e15c03f3bc3869a0849575"
   }
 ]

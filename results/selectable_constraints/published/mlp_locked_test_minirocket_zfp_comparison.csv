@@ -1,0 +1,2 @@
+panel,E_id,joint_id,E_bytes,joint_bytes,E_BA,joint_BA,delta_BA,groups_better,groups_tied,groups_worse,leave_one_group_out_min_delta_BA,leave_one_group_out_max_delta_BA
+minirocket_zfp,MITBIH_zfp_L16_E_9ae492a696e9,MITBIH_zfp_L16_EA_c889a749290c,71721,62795,0.7501117618764678,0.7438256868403929,-0.006286075036075039,1,8,2,-0.010486111111111113,0.002460317460317457

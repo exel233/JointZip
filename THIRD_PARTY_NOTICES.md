@@ -66,3 +66,5 @@ Chronos-2 and Chronos-Bolt weights as Apache-2.0 and the TimesFM 3 weights under
 automatically a licence for its weights or training data. Obtain these materials
 under their applicable provider terms. No pretrained weights or raw benchmark
 datasets are redistributed here.
+
+The [December downstream adapters](docs/SELECTABLE_CONSTRAINTS.md) cite the pinned MiniRocket, TS2Vec, k-Shape, MLP and RRest sources used in the case study. Upstream code and weights for those methods are acquired separately. The bundled WeakShape streams contain project-generated synthetic data.

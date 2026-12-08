@@ -1,6 +1,6 @@
 # Supporting artifact guide
 
-This snapshot accompanies the November 1, 2026 manuscript. It is organized for
+The map below describes the November 1, 2026 artifact. The [December extension](SELECTABLE_CONSTRAINTS.md) covers user-selected constraints and the dense E-only comparison. It is organized for
 inspection and result reproduction without access to the authors' computer.
 An ordinary Git clone or the tagged source archive provides the same files.
 No reviewer account or identifying request to the authors is needed to read it.

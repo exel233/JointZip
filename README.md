@@ -1,10 +1,12 @@
 # JointZip
 
-**A Compression Framework for Preserving Pointwise Accuracy, Correlation, and Autocorrelation**
+**Time-Series Compression with User-Selected Bounds on Error, Correlation, and Autocorrelation**
 
-JointZip compresses time-series archives whose future analytical tasks are not known at ingestion time. It wraps a compatible error-bounded compressor with window-level parameter search, validation of decoded values, and selective correction. Pointwise error (E), source–reconstruction Pearson correlation (R), and finite-lag autocorrelation (A) are checked together. Stored corrections and metadata are included in the encoded size, and decoding needs no original data.
+JointZip compresses time-series archives whose future analytical tasks are not known at ingestion time. It wraps a compatible error-bounded compressor with window-level parameter search, validation of decoded values, and selective correction. The data owner selects bounds on pointwise error (E), source–reconstruction Pearson correlation (R), and finite-lag autocorrelation distortion (A). The same selected bounds apply throughout a file. Stored corrections and metadata are included in the encoded size, and decoding needs no original data.
 
 This is the supporting artifact for the manuscript by **Xingjian Jiang and Yinan Yu**, Chalmers University of Technology. It covers six backend configurations (SZ3, ZFP, SPERR-1D, Serf-XOR, Serf-QT, and SZ2016), four downstream task families, the E/ER/EA/ERA ablation, the FordA/FordB ACF study, and the common complete-file accounting comparison with lossless Zstd.
+
+The December update adds the dense E-only and expanded-search case study and the measured R-only, A-only and RA configurations. [December code, inputs and replay instructions](docs/SELECTABLE_CONSTRAINTS.md).
 
 ## Start here
 
@@ -27,6 +29,7 @@ Python 3.10+ and its standard library are sufficient. These commands read the re
 ```sh
 python scripts/reproduce_large_table.py
 python scripts/verify_supplemental_results.py
+python scripts/verify_selectable_constraints.py
 python scripts/verify_artifact.py
 ```
 
@@ -52,13 +55,13 @@ These synthetic checks exercise framing, source-independent decoding, and constr
 
 ## Scope of the evidence
 
-The result archive preserves all prescribed settings and unfavorable outcomes. Comparisons use the same requested tolerance, not a matched compression ratio. The correction ablation is conditional on the recorded candidate pools. The Ford study includes both A thresholds and both classification consumers, while the lossless study charges both methods' complete files under common metadata. These are exploratory results on the specified workloads, not a guarantee of improvement on every unknown task.
+The result archive preserves all prescribed settings and unfavorable outcomes. The original six-backend benchmark compares the same requested tolerance. The separate case study compares measured files at a common byte budget or a common accuracy target. The correction ablation is conditional on the recorded candidate pools. The Ford study includes both A thresholds and both classification consumers, while the lossless study charges both methods' complete files under common metadata. These are exploratory results on the specified workloads, not a guarantee of improvement on every unknown task.
 
 The original native runs are not rerun when this package is assembled. Source snapshots, recorded scientific results, and the checks executed for this release are identified separately. See [validation](validation/) and the artifact guide.
 
 ## Version, citation, and terms
 
-The `vldb2027-submission-20261101-r2` tag fixes this supporting-material snapshot. Use that tag or its commit hash when citing results, rather than a moving branch. Citation metadata is supplied in [CITATION.cff](CITATION.cff). This repository does not claim a PVLDB reproducibility badge or acceptance of the manuscript.
+The `vldb2027-submission-20261101-r2` tag preserves the November artifact. The `paper-artifact-20261208` tag identifies this December code and measurement release. Citation metadata is supplied in [CITATION.cff](CITATION.cff). This repository does not claim a PVLDB reproducibility badge or acceptance of the manuscript.
 
 Raw benchmarks, pretrained weights, and native binaries are obtained separately from their providers. Dataset/model identities and preparation entry points are documented. The project has not granted a new project-wide software licence; upstream dependencies retain their own terms, including Serf's non-commercial restriction. See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
 

@@ -1,0 +1,28 @@
+{
+  "artifact": "paper-artifact-20261208",
+  "scientific_rerun": false,
+  "checks": {
+    "december_case_table": {
+      "complete_e_only_candidates_per_panel": 145,
+      "complete_expanded_candidates_per_panel": 280,
+      "numeric_paper_rows_verified": 5,
+      "distinct_complete_synthetic_streams_verified": 8,
+      "e_disabled_files_with_verified_constraints": 18
+    },
+    "main_benchmark_table": {
+      "paired_cells_verified": 306
+    },
+    "november_supplemental_results": "passed",
+    "offline_codec_smoke": "passed (synthetic backends)",
+    "joint_search_synthetic_orchestration_tests": {
+      "passed": 12,
+      "environment": "Ubuntu WSL with the scientific environment definition, no native experiments"
+    },
+    "mat73_reader_synthetic_tests": {
+      "passed": 8,
+      "environment": "Ubuntu WSL with h5py"
+    },
+    "synthetic_data_generator": "passed",
+    "portable_index": "Relative result paths resolved under a user-supplied JOINTZIP_ARCHIVE_DIR."
+  }
+}

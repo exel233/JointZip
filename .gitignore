@@ -17,3 +17,10 @@ generated/
 *.fdb_latexmk
 .DS_Store
 Thumbs.db
+
+# Local reproduction inputs, models and experiment checkpoints
+code/local-data/
+code/experiments/results/
+code/experiments/storage/
+code/docs/vldb/published_consumers_20261125/
+code/docs/vldb/structured_consumers_20261124/
